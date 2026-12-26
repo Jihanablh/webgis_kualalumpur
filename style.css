@@ -275,6 +275,8 @@ html, body {
 }
 
 /* Hide default Leaflet attribution styling to restyle */
+.peta-gelap { filter: grayscale(1) invert(1) brightness(.85) contrast(.9); }
+
 .leaflet-control-attribution {
     background: var(--bg-glass) !important;
     backdrop-filter: blur(12px) !important;
